@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #0f1a14;
+  padding: 40px 16px;
+  color: #e8f0ea;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #5a8a6a;
+  margin-bottom: 28px;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.total-card {
+  background: #1a3a24;
+  border-radius: 20px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 160px;
+  border: 1px solid #2a4a34;
+}
+
+.total-card p {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #5a8a6a;
+  font-weight: 500;
+}
+
+.total-card h2 {
+  font-family: 'DM Mono', monospace;
+  font-size: 32px;
+  font-weight: 400;
+  color: #c8f0d0;
+  letter-spacing: -1px;
+  margin-top: 12px;
+}
+
+.barras {
+  background: #152a1e;
+  border-radius: 20px;
+  padding: 20px 24px;
+  border: 1px solid #2a4a34;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  justify-content: center;
+}
+
+.barra-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.barra-label {
+  font-size: 10px;
+  color: #5a8a6a;
+  width: 80px;
+  flex-shrink: 0;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.barra-bg {
+  flex: 1;
+  height: 5px;
+  background: #1f3828;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.barra-fill {
+  height: 100%;
+  border-radius: 99px;
+  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  opacity: 0.85;
+}
+
+.barra-importe {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  color: #7aaa8a;
+  width: 60px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.formulario {
+  display: grid;
+  grid-template-columns: 1fr 100px 130px auto;
+  gap: 8px;
+  background: #152a1e;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid #2a4a34;
+  margin-top: 12px;
+  margin-bottom: 10px;
+}
+
+.formulario input,
+.formulario select {
+  padding: 10px 14px;
+  border: 1px solid #2a4a34;
+  border-radius: 10px;
+  font-size: 13px;
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+  background: #0f1a14;
+  color: #e8f0ea;
+  transition: border-color 0.15s;
+}
+
+.formulario input:focus,
+.formulario select:focus {
+  border-color: #4a9a5a;
+}
+
+.formulario input::placeholder {
+  color: #3a5a44;
+}
+
+.formulario select option {
+  background: #0f1a14;
+}
+
+.formulario button {
+  padding: 10px 18px;
+  background: #2a6a3a;
+  color: #c8f0d0;
+  border: none;
+  border-radius: 10px;
+  font-size: 13px;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+
+.formulario button:hover {
+  background: #3a8a4a;
+}
+
+.error {
+  color: #e07070;
+  font-size: 12px;
+  margin-bottom: 10px;
+  padding-left: 2px;
+}
+
+.lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  margin-top: 16px;
+  background: #152a1e;
+  border-radius: 20px;
+  border: 1px solid #2a4a34;
+  overflow: hidden;
+}
+
+.lista li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  border-bottom: 1px solid #1f3828;
+  transition: background 0.15s;
+}
+
+.lista li:last-child {
+  border-bottom: none;
+}
+
+.lista li:hover {
+  background: #1a3224;
+}
+
+.gasto-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.punto {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  opacity: 0.8;
+}
+
+.gasto-desc {
+  font-size: 14px;
+  color: #c8e0d0;
+  font-weight: 400;
+}
+
+.gasto-cat {
+  font-size: 10px;
+  color: #4a7a5a;
+  margin-top: 3px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  font-weight: 500;
+}
+
+.gasto-derecha {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.gasto-importe {
+  font-family: 'DM Mono', monospace;
+  font-size: 14px;
+  color: #8aca9a;
+  font-weight: 400;
+}
+
+.borrar {
+  background: none;
+  border: none;
+  color: #2a4a34;
+  font-size: 12px;
+  cursor: pointer;
+  transition: color 0.15s;
+  padding: 0;
+}
+
+.borrar:hover {
+  color: #e07070;
+}
+
+.vacio {
+  text-align: center;
+  color: #3a5a44;
+  font-size: 13px;
+  padding: 32px 0;
+}
