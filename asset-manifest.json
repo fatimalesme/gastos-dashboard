@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/gastos-dashboard/static/css/main.6f24319e.css",
+    "main.js": "/gastos-dashboard/static/js/main.5008e784.js",
+    "static/js/453.a2913591.chunk.js": "/gastos-dashboard/static/js/453.a2913591.chunk.js",
+    "index.html": "/gastos-dashboard/index.html",
+    "main.6f24319e.css.map": "/gastos-dashboard/static/css/main.6f24319e.css.map",
+    "main.5008e784.js.map": "/gastos-dashboard/static/js/main.5008e784.js.map",
+    "453.a2913591.chunk.js.map": "/gastos-dashboard/static/js/453.a2913591.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6f24319e.css",
+    "static/js/main.5008e784.js"
+  ]
+}
